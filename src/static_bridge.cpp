@@ -29,24 +29,27 @@ int main(int argc, char *argv[]) {
 
   std::vector<std::tuple<std::string, std::string, std::string, size_t>>
       topics = {
-          {"iiwa/joint_states", "sensor_msgs/JointState",
-           "sensor_msgs/msg/JointState", 10},
-          {"iiwa7/joint_states", "sensor_msgs/JointState",
-           "sensor_msgs/msg/JointState", 10},
-          {"iiwa14/joint_states", "sensor_msgs/JointState",
-           "sensor_msgs/msg/JointState", 10},
-          {"/mesh_target", "visualization_msgs/Marker",
-           "visualization_msgs/msg/Marker", 10},
-          {"/passive_control/pos_quat", "geometry_msgs/Pose",
-           "geometry_msgs/msg/PoseStamped", 10},
-          {"/passive_control/iiwa7/des_pos_quat", "geometry_msgs/PoseStamped",
-           "geometry_msgs/msg/PoseStamped", 10},
-          {"/passive_control/iiwa14/des_pos_quat", "geometry_msgs/PoseStamped",
-           "geometry_msgs/msg/PoseStamped", 10},
-          {"/passive_control/iiwa7/des_twist", "geometry_msgs/TwistStamped",
-           "geometry_msgs/msg/TwistStamped", 10},
-          {"/passive_control/iiwa14/des_twist", "geometry_msgs/TwistStamped",
-           "geometry_msgs/msg/TwistStamped", 10}};
+          {"/ft_sensor/netft_data", "geometry_msgs/WrenchStamped",
+            "geometry_msgs/msg/WrenchStamped", 10}};
+
+          // {"iiwa/joint_states", "sensor_msgs/JointState",
+          //  "sensor_msgs/msg/JointState", 10},
+          // {"iiwa7/joint_states", "sensor_msgs/JointState",
+          //  "sensor_msgs/msg/JointState", 10},
+          // {"iiwa14/joint_states", "sensor_msgs/JointState",
+          //  "sensor_msgs/msg/JointState", 10},
+          // {"/mesh_target", "visualization_msgs/Marker",
+          //  "visualization_msgs/msg/Marker", 10},
+          // {"/passive_control/pos_quat", "geometry_msgs/Pose",
+          //  "geometry_msgs/msg/PoseStamped", 10},
+          // {"/passive_control/iiwa7/des_pos_quat", "geometry_msgs/PoseStamped",
+          //  "geometry_msgs/msg/PoseStamped", 10},
+          // {"/passive_control/iiwa14/des_pos_quat", "geometry_msgs/PoseStamped",
+          //  "geometry_msgs/msg/PoseStamped", 10},
+          // {"/passive_control/iiwa7/des_twist", "geometry_msgs/TwistStamped",
+          //  "geometry_msgs/msg/TwistStamped", 10},
+          // {"/passive_control/iiwa14/des_twist", "geometry_msgs/TwistStamped",
+          //  "geometry_msgs/msg/TwistStamped", 10}};
 
   // Container for bridge handles
   std::vector<ros1_bridge::BridgeHandles> handles_list;
